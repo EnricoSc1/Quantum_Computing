@@ -10,6 +10,7 @@ from qiskit_aer import AerSimulator
 from qiskit.visualization import plot_histogram
 %matplotlib inline
 
+#The operator we are considering is represented by the Controlled Phase Gate, whose eigenvector is |10...0>
 def build_register(qc, dim_eigenvector, phase):
 
     n = qc.num_qubits
